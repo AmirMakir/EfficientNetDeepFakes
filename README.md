@@ -132,5 +132,9 @@ Best model checkpoint is saved based on validation F1 score.
 - Validation set uses no augmentation for accurate evaluation
 - The architecture is optimized for 220×220 input images
 
-## If you want to read more about model:
-Medium: 
+## If you want to read more about architecture:
+Medium: [medium](https://medium.com/@AmirMak/efficientnet-made-simple-the-architecture-that-broke-imagenet-records-306f1d2c8eec?postPublishedType=initial)
+
+## me:
+twitter - https://x.com/AmirMakirov
+LinkedIn - www.linkedin.com/in/amir-makirov-7766a7335
